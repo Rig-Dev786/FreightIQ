@@ -1,0 +1,5 @@
+port_code,port_name,region,capacity_tonnes,berth_depth_m,handling_constraint,preferred_vessel_type
+PORT_01,Paradip,East Coast India,1200000,14.5,Limited draft for larger vessels,Handymax
+PORT_02,Visakhapatnam,East Coast India,1800000,16.0,High congestion during peak season,Panamax
+PORT_03,Chennai,South India,1500000,15.0,Need tidal coordination,Handymax
+PORT_04,Dhamra,East Coast India,900000,13.5,Limited berth availability,Handysize
